@@ -1,0 +1,9 @@
+psycopg2-binary
+pandas
+python-dateutil
+spacy
+rapidfuzz
+tqdm
+python-dotenv
+openai
+sentence-transformers

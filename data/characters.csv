@@ -1,0 +1,49 @@
+character_id,series_id,name,role_type,wiki_link,description
+1,1,Eddard Stark,main,https://en.wikipedia.org/wiki/Eddard_Stark,"Lord of Winterfell and Warden of the North, whose execution sets off the War of the Five Kings."
+2,1,Catelyn Stark,main,https://en.wikipedia.org/wiki/Catelyn_Stark,"Matriarch of House Stark, driven by loyalty to family and political alliances."
+3,1,Robb Stark,main,https://en.wikipedia.org/wiki/Robb_Stark,Eldest Stark son who leads the Northern rebellion against the Iron Throne.
+4,1,Sansa Stark,main,https://en.wikipedia.org/wiki/Sansa_Stark,Eldest Stark daughter who evolves into a politically astute leader.
+5,1,Arya Stark,main,https://en.wikipedia.org/wiki/Arya_Stark,Young Stark daughter who trains as an assassin and rejects traditional noble roles.
+6,1,Bran Stark,main,https://en.wikipedia.org/wiki/Bran_Stark,Stark son who becomes the Three-Eyed Raven with supernatural knowledge.
+7,1,Jon Snow,main,https://en.wikipedia.org/wiki/Jon_Snow_(character),Bastard son of Ned Stark who rises as a leader in the Night’s Watch and beyond.
+8,1,Tyrion Lannister,main,https://en.wikipedia.org/wiki/Tyrion_Lannister,Witty and intelligent Lannister who serves as Hand of the Queen.
+9,1,Cersei Lannister,main,https://en.wikipedia.org/wiki/Cersei_Lannister,Ambitious and ruthless queen driven by power and family loyalty.
+10,1,Jaime Lannister,main,https://en.wikipedia.org/wiki/Jaime_Lannister,"Knight known as the Kingslayer, struggling between honor and love."
+11,1,Tywin Lannister,supporting,https://en.wikipedia.org/wiki/Tywin_Lannister,Patriarch of House Lannister and a formidable political strategist.
+12,1,Daenerys Targaryen,main,https://en.wikipedia.org/wiki/Daenerys_Targaryen,Exiled Targaryen princess seeking to reclaim the Iron Throne with dragons.
+13,1,Viserys Targaryen,supporting,https://en.wikipedia.org/wiki/Viserys_Targaryen_(son_of_Aerys_II),Daenerys’s abusive brother obsessed with restoring Targaryen rule.
+14,1,Jorah Mormont,main,https://en.wikipedia.org/wiki/Jorah_Mormont,Exiled knight and loyal advisor to Daenerys Targaryen.
+15,1,Missandei,supporting,https://en.wikipedia.org/wiki/Missandei,Trusted confidante and interpreter for Daenerys.
+16,1,Grey Worm,supporting,https://en.wikipedia.org/wiki/Grey_Worm,Leader of the Unsullied army and loyal commander to Daenerys.
+17,1,Samwell Tarly,main,https://en.wikipedia.org/wiki/Samwell_Tarly,Member of the Night’s Watch whose knowledge proves crucial.
+18,1,Jeor Mormont,supporting,https://en.wikipedia.org/wiki/Jeor_Mormont,Lord Commander of the Night’s Watch during Jon Snow’s early years.
+19,1,Alliser Thorne,supporting,https://en.wikipedia.org/wiki/Alliser_Thorne,Harsh and antagonistic officer of the Night’s Watch.
+20,1,Petyr Baelish,main,https://en.wikipedia.org/wiki/Petyr_Baelish,"Scheming nobleman known as Littlefinger, master of manipulation."
+21,1,Varys,main,https://en.wikipedia.org/wiki/Varys,Spymaster who operates through secrets and information networks.
+22,1,Brienne of Tarth,main,https://en.wikipedia.org/wiki/Brienne_of_Tarth,Honor-bound warrior sworn to protect the Stark daughters.
+23,1,Theon Greyjoy,main,https://en.wikipedia.org/wiki/Theon_Greyjoy,Ward of the Starks whose identity crisis leads to betrayal and redemption.
+24,1,Yara Greyjoy,supporting,https://en.wikipedia.org/wiki/Yara_Greyjoy,Fierce warrior and leader of the Ironborn.
+25,1,Balon Greyjoy,supporting,https://en.wikipedia.org/wiki/Balon_Greyjoy,Head of House Greyjoy and rebel against the Iron Throne.
+26,1,Stannis Baratheon,main,https://en.wikipedia.org/wiki/Stannis_Baratheon,Claimant to the Iron Throne guided by law and prophecy.
+27,1,Renly Baratheon,supporting,https://en.wikipedia.org/wiki/Renly_Baratheon,Charismatic Baratheon brother with his own claim to the throne.
+28,1,Robert Baratheon,supporting,https://en.wikipedia.org/wiki/Robert_Baratheon,King of the Seven Kingdoms at the start of the series.
+29,1,Melisandre,main,https://en.wikipedia.org/wiki/Melisandre,Red Priestess of R’hllor influencing Stannis through prophecy.
+30,1,Davos Seaworth,main,https://en.wikipedia.org/wiki/Davos_Seaworth,Former smuggler turned moral compass and advisor to Stannis.
+31,1,Sandor Clegane,main,https://en.wikipedia.org/wiki/Sandor_Clegane,Brutal but complex warrior known as the Hound.
+32,1,Gregor Clegane,supporting,https://en.wikipedia.org/wiki/Gregor_Clegane,Violent knight known as the Mountain.
+33,1,Oberyn Martell,supporting,https://en.wikipedia.org/wiki/Oberyn_Martell,Prince of Dorne seeking justice for his sister.
+34,1,Ellaria Sand,supporting,https://en.wikipedia.org/wiki/Ellaria_Sand,Paramour of Oberyn Martell involved in Dornish politics.
+35,1,Margaery Tyrell,main,https://en.wikipedia.org/wiki/Margaery_Tyrell,Politically savvy queen with strong public appeal.
+36,1,Olenna Tyrell,supporting,https://en.wikipedia.org/wiki/Olenna_Tyrell,Sharp-tongued matriarch of House Tyrell.
+37,1,High Sparrow,supporting,https://en.wikipedia.org/wiki/High_Sparrow,Religious leader who challenges royal authority.
+38,1,Ramsay Bolton,main,https://en.wikipedia.org/wiki/Ramsay_Bolton,Sadistic lord known for cruelty and psychological manipulation.
+39,1,Roose Bolton,supporting,https://en.wikipedia.org/wiki/Roose_Bolton,Cold and calculating lord who betrays the Starks.
+40,1,Ygritte,supporting,https://en.wikipedia.org/wiki/Ygritte,Wildling warrior and Jon Snow’s lover.
+41,1,Tormund Giantsbane,main,https://en.wikipedia.org/wiki/Tormund_Giantsbane,Wildling leader and ally of Jon Snow.
+42,1,The Night King,supporting,https://en.wikipedia.org/wiki/Night_King,Leader of the White Walkers and existential threat to humanity.
+43,1,Hodor,supporting,https://en.wikipedia.org/wiki/Hodor,"Gentle giant and loyal companion to Bran Stark, known for his limited speech."
+44,1,Daario Naharis,supporting,https://en.wikipedia.org/wiki/Daario_Naharis,Mercenary leader and romantic interest of Daenerys Targaryen.
+45,1,Ser Pounce,supporting,https://en.wikipedia.org/wiki/Ser_Pounce,"King Tommen’s beloved cat, frequently referenced humorously."
+46,1,Rickon Stark,supporting,https://en.wikipedia.org/wiki/Rickon_Stark,Youngest Stark child whose fate highlights the brutality of war.
+47,1,Podrick Payne,supporting,https://en.wikipedia.org/wiki/Podrick_Payne,Loyal squire to Tyrion Lannister and later Brienne of Tarth.
+48,1,Doran Martell,supporting,https://en.wikipedia.org/wiki/Doran_Martell,Prince of Dorne who rules cautiously while plotting revenge.
